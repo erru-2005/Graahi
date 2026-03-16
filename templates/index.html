@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graahi - Face Recognition Attendance System</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #1a73e8;
+            --secondary-color: #5f6368;
+            --text-color: #202124;
+            --light-bg: #f8f9fa;
+            --border-color: #dadce0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: var(--text-color);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header Styles */
+        header {
+            padding: 2.5rem 2rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: row;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 120px;
+            height: auto;
+            object-fit: contain;
+            image-rendering: -webkit-optimize-contrast;
+        }
+
+        .college-info {
+            text-align: left;
+            position: relative;
+        }
+
+        .college-name {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #1a202c;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+
+        .college-divider {
+            height: 1px;
+            width: 100%;
+            max-width: 700px;
+            background-color: #dadce0;
+            margin: 12px 0;
+            border-radius: 0;
+        }
+
+        .college-subtitle {
+            font-size: 0.95rem;
+            color: var(--secondary-color);
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        /* Shine Effect for Header */
+        header {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(to right,
+                    rgba(255, 255, 255, 0) 0%,
+                    rgba(255, 255, 255, 0.3) 50%,
+                    rgba(255, 255, 255, 0) 100%);
+            transform: rotate(30deg);
+            animation: shimmer 6s infinite linear;
+            pointer-events: none;
+        }
+
+        @keyframes shimmer {
+            0% {
+                transform: translateX(-150%) rotate(30deg);
+            }
+
+            100% {
+                transform: translateX(150%) rotate(30deg);
+            }
+        }
+
+        /* Main Content Styles */
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .software-name {
+            font-family: 'Poppins', sans-serif;
+            font-size: 4.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            letter-spacing: -1px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+
+        .description {
+            font-size: 1.5rem;
+            color: #444;
+            font-weight: 500;
+            margin-bottom: 3rem;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #3c4043;
+            background-color: transparent;
+            border: 1.5px solid #5f6368;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            text-decoration: none;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .cta-button i {
+            margin-right: 12px;
+            font-size: 1.2rem;
+        }
+
+        .cta-button:hover {
+            background-color: var(--light-bg);
+            border-color: #999;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .cta-button:active {
+            transform: translateY(0);
+        }
+
+        /* Footer Styles */
+        footer {
+            padding: 2rem;
+            text-align: center;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+            font-size: 0.95rem;
+            color: var(--secondary-color);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-brand {
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 1.5rem;
+            }
+
+            .header-content {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .college-info {
+                text-align: center;
+            }
+
+            .college-name {
+                font-size: 1.4rem;
+            }
+
+            .college-subtitle {
+                font-size: 0.9rem;
+            }
+
+            .software-name {
+                font-size: 3.5rem;
+            }
+
+            .description {
+                font-size: 1.2rem;
+            }
+
+            .cta-button {
+                width: 100%;
+                padding: 12px 20px;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        main>* {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .software-name {
+            animation-delay: 0.1s;
+        }
+
+        .tagline {
+            animation-delay: 0.2s;
+        }
+
+        .description {
+            animation-delay: 0.3s;
+        }
+
+        .cta-button {
+            animation-delay: 0.4s;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <img src="/static/logo-removebg-preview.png" alt="College Logo" class="logo">
+            <div class="college-info">
+                <h1 class="college-name">Dr. B. B. Hegde First Grade College, Kundapura</h1>
+                <div class="college-divider"></div>
+                <p class="college-subtitle">A Unit of Coondapur Education Society (R)</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="software-name">Graahi</h2>
+        <p class="tagline">"YOUR PRESENCE, OUR PRIORITY"</p>
+        <p class="description">Face Recognition Attendance System</p>
+
+        <a href="/attendance" class="cta-button">
+            <i class="fa-solid fa-id-card"></i> Take Attendance
+        </a>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 <span class="footer-brand">Graahi</span> | Developed by Incubation Center | All Rights
+                Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Audio Feedback
+        const audioNoInternet = new Audio('/static/audio/NO_INTERNET_CONNECTION.mp3');
+        const audioConnected = new Audio('/static/audio/connected_TO_SERVER.mp3');
+
+        let isSystemOffline = false;
+        let offlineInterval;
+        const INTERNET_ALERT_INTERVAL = (Number("{{ internet_alert_interval }}") || 5) * 1000;
+
+        function playAudio(audio) {
+            if (audio) {
+                audio.pause();
+                audio.currentTime = 0;
+                audio.play().catch(e => console.error("Audio blocked:", e));
+            }
+        }
+
+        async function checkNetworkStatus() {
+            try {
+                // Try to fetch a small resource to check actual server connectivity
+                const response = await fetch('/static/logo-removebg-preview.png', { method: 'HEAD', cache: 'no-store' });
+
+                if (isSystemOffline && response.ok) {
+                    playAudio(audioConnected);
+                    clearInterval(offlineInterval);
+                    isSystemOffline = false;
+                    console.log("System back online");
+                }
+            } catch (err) {
+                if (!isSystemOffline) {
+                    isSystemOffline = true;
+                    playAudio(audioNoInternet);
+                    console.log("System offline, starting alerts");
+
+                    // Repeat alert
+                    clearInterval(offlineInterval);
+                    offlineInterval = setInterval(() => {
+                        if (isSystemOffline) {
+                            playAudio(audioNoInternet);
+                        }
+                    }, INTERNET_ALERT_INTERVAL);
+                }
+            }
+        }
+
+        // Start periodic health checks
+        setInterval(checkNetworkStatus, 3000);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+jinja2
+python-multipart
+opencv-python
+numpy
+insightface
+onnxruntime
+apscheduler
+python-dotenv

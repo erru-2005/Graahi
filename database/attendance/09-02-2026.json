@@ -1,0 +1,38 @@
+[
+  {
+    "student_id": "BBHCF001",
+    "name": "Prof. K. Umesh Shetty",
+    "checkin": "2026-02-09T21:12:27.121702",
+    "checkout": "2026-02-09T21:12:45.204850"
+  },
+  {
+    "student_id": "BBHCF001",
+    "name": "Prof. K. Umesh Shetty",
+    "checkin": "2026-02-09T21:12:51.309950",
+    "checkout": "2026-02-09T21:15:27.633426"
+  },
+  {
+    "student_id": "BBHCF001",
+    "name": "Prof. K. Umesh Shetty",
+    "checkin": "2026-02-09T21:15:32.119431",
+    "checkout": "2026-02-09T21:15:42.456897"
+  },
+  {
+    "student_id": "BBHCF001",
+    "name": "Prof. K. Umesh Shetty",
+    "checkin": "2026-02-09T21:15:48.537925",
+    "checkout": "2026-02-09T21:16:34.211918"
+  },
+  {
+    "student_id": "BBHCF001",
+    "name": "Prof. K. Umesh Shetty",
+    "checkin": "2026-02-09T21:16:40.460808",
+    "checkout": "2026-02-09T21:18:34.066846"
+  },
+  {
+    "student_id": "BBHCF001",
+    "name": "Prof. K. Umesh Shetty",
+    "checkin": "2026-02-09T21:18:39.451826",
+    "checkout": "2026-02-09T21:19:02.326878"
+  }
+]

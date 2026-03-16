@@ -1,0 +1,247 @@
+2026-02-09 20:50:42,364 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 20:50:42,366 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 20:50:42,367 - INFO - Scheduler started
+2026-02-09 20:50:42,368 - INFO - Scheduler has been shut down
+2026-02-09 20:51:03,954 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 20:51:03,956 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 20:51:03,956 - INFO - Scheduler started
+2026-02-09 20:54:09,083 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 20:54:09,085 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 20:54:09,382 - INFO - Scheduler started
+2026-02-09 20:54:09,384 - INFO - Scheduler has been shut down
+2026-02-09 20:55:43,879 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 20:55:43,881 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 20:55:43,881 - INFO - Scheduler started
+2026-02-09 20:55:43,883 - INFO - Scheduler has been shut down
+2026-02-09 20:55:58,764 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 20:55:58,766 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 20:55:58,766 - INFO - Scheduler started
+2026-02-09 20:56:05,665 - INFO - Scheduler has been shut down
+2026-02-09 20:56:20,308 - INFO - Scheduler has been shut down
+2026-02-09 20:56:28,670 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 20:56:28,672 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 20:56:28,672 - INFO - Scheduler started
+2026-02-09 20:58:47,997 - INFO - Removed job daily_report
+2026-02-09 20:58:47,999 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 20:59:02,904 - INFO - Removed job daily_report
+2026-02-09 20:59:02,904 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:00:00,006 - INFO - Running job "process_daily_reports (trigger: cron[hour='21', minute='0'], next run at: 2026-02-09 21:00:00 +05)" (scheduled at 2026-02-09 21:00:00+05:00)
+2026-02-09 21:00:00,010 - WARNING - Missing email for BBHCF001 (Prof. K. Umesh Shetty)
+2026-02-09 21:00:00,011 - WARNING - Missing email for BBHCF002 (Dr. Chethan Shetty K)
+2026-02-09 21:00:00,011 - WARNING - Missing email for BBHCF003 (Mr. Rakshith Rao)
+2026-02-09 21:00:00,011 - WARNING - Missing email for BBHCF004 (Mr. Giriraj Bhat)
+2026-02-09 21:00:00,011 - WARNING - Missing email for BBHCF005 (Mrs. Veena V. Bhat)
+2026-02-09 21:00:00,011 - WARNING - Missing email for BBHCF006 (Mr. Rajesh Shetty)
+2026-02-09 21:00:00,011 - WARNING - Missing email for BBHCF007 (Mr. Satish Shetty)
+2026-02-09 21:00:00,011 - WARNING - Missing email for BBHCF008 (Mrs. Preeti Hegde)
+2026-02-09 21:00:00,011 - WARNING - Missing email for BBHCF009 (Mr. Sudhir Kumar)
+2026-02-09 21:00:00,011 - WARNING - Missing email for BBHCF010 (Mrs. Malathi)
+2026-02-09 21:00:00,011 - WARNING - Missing email for BBHCF011 (Mr. Yogeesh)
+2026-02-09 21:00:00,012 - WARNING - Missing email for BBHCF012 (Mr. Sathish Kanchan)
+2026-02-09 21:00:00,012 - WARNING - Missing email for BBHCF013 (Mrs. Prithvishri G. Shetty)
+2026-02-09 21:00:00,012 - WARNING - Missing email for BBHCF014 (Ms. Deepa Poojary)
+2026-02-09 21:00:00,012 - WARNING - Missing email for BBHCF015 (Mrs. Vinaya V. Shetty)
+2026-02-09 21:00:00,012 - WARNING - Missing email for BBHCF016 (Mr. Sharath Kumar)
+2026-02-09 21:00:00,013 - WARNING - Missing email for BBHCF017 (Mrs. Shwetha B.)
+2026-02-09 21:00:00,013 - WARNING - Missing email for BBHCF018 (Mrs. Joseline Renita D. Almeida)
+2026-02-09 21:00:00,013 - WARNING - Missing email for BBHCF019 (Ms. Pooja)
+2026-02-09 21:00:00,013 - WARNING - Missing email for BBHCF020 (Mr. Akshay Kumar)
+2026-02-09 21:00:00,013 - WARNING - Missing email for BBHCF021 (Mr. Kishor Krishna Marakala)
+2026-02-09 21:00:00,013 - WARNING - Missing email for BBHCF022 (Mr. Vinod Kumar K)
+2026-02-09 21:00:00,013 - WARNING - Missing email for BBHCF023 (Mr. Shreyas)
+2026-02-09 21:00:00,013 - WARNING - Missing email for BBHCF024 (Mrs. Nanda Rai)
+2026-02-09 21:00:00,014 - WARNING - Missing email for BBHCF025 (Mrs. Avitha M. Correa)
+2026-02-09 21:00:00,014 - WARNING - Missing email for BBHCF026 (Mr. Hareesha B.)
+2026-02-09 21:00:00,014 - WARNING - Missing email for BBHCF027 (Mr. Praveen Mogaveera)
+2026-02-09 21:00:00,014 - WARNING - Missing email for BBHCF028 (Mr. Rajath Bangera)
+2026-02-09 21:00:00,014 - WARNING - Missing email for BBHCF029 (Ms. Vishalakshi S)
+2026-02-09 21:00:00,015 - WARNING - Missing email for BBHCF030 (Mrs. Deepika  G)
+2026-02-09 21:00:00,015 - WARNING - Missing email for BBHCF031 (Ms. Ravina C.  Poojari)
+2026-02-09 21:00:00,015 - WARNING - Missing email for BBHCF032 (Mrs. Swathi G.  Rao)
+2026-02-09 21:00:00,015 - WARNING - Missing email for BBHCF033 (Mrs. Surekha)
+2026-02-09 21:00:00,015 - WARNING - Missing email for BBHCF034 (Mrs. Reshma Shetty)
+2026-02-09 21:00:00,016 - WARNING - Missing email for BBHCF035 (Mrs. Praveena M Poojary)
+2026-02-09 21:00:00,016 - WARNING - Missing email for BBHCF036 (Ms. Rashmitha Shetty)
+2026-02-09 21:00:00,016 - WARNING - Missing email for BBHCF037 (Dr. Deepa)
+2026-02-09 21:00:00,016 - WARNING - Missing email for BBHCF038 (Mrs. Revathi D.)
+2026-02-09 21:00:00,017 - WARNING - Missing email for BBHCF039 (Mrs. Megha S  Bhat)
+2026-02-09 21:00:00,017 - WARNING - Missing email for BBHCF040 (Mr. Mahesh Kumar)
+2026-02-09 21:00:00,017 - WARNING - Missing email for BBHCF041 (Mr. Harish Kanchan)
+2026-02-09 21:00:00,017 - WARNING - Missing email for BBHCF042 (Mrs. Wilma Sharal Cornelio)
+2026-02-09 21:00:00,017 - WARNING - Missing email for BBHCF043 (Mrs. Jayalakshmi K)
+2026-02-09 21:00:00,018 - WARNING - Missing email for BBHCF044 (Mrs. Pavithra)
+2026-02-09 21:00:00,018 - WARNING - Missing email for BBHCF045 (Mr. Shreekanth)
+2026-02-09 21:00:00,018 - WARNING - Missing email for BBHCF046 (Ms. Megha)
+2026-02-09 21:00:00,018 - WARNING - Missing email for BBHCF047 (Ms. Rashmi Gavadi)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCF049 (Mrs.  Nirmala  B.)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCF050 (Mrs. Vijaya Shree A)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCF051 (Ms. Shivani Adiga)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCF052 (Mr. Mahesh Poojari)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCF053 (Mr. Ranjith T.N.)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCF054 (Mr. Thimmappa D.S)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCF055 (Mr. Mahesh Naik)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCFN001 (Ms. Gayathri Shet)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCFN002 (Mrs. Surekha Shetty)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCFN003 (Mr. Sudheendra K.S)
+2026-02-09 21:00:00,019 - WARNING - Missing email for BBHCFN004 (Mrs. Vidyavathi Shetty)
+2026-02-09 21:00:00,020 - WARNING - Missing email for BBHCFN005 (Ms. Sangeetha)
+2026-02-09 21:00:00,020 - WARNING - Missing email for BBHCFN006 (Mr. Sharath kotari)
+2026-02-09 21:00:00,020 - WARNING - Missing email for BBHCFN007 (Mr. Nithyananda Nayak)
+2026-02-09 21:00:00,020 - WARNING - Missing email for BBHCFN008 (Mr. Rakshith K.)
+2026-02-09 21:00:00,020 - WARNING - Missing email for BBHCFN009 (Mrs. Supreetha)
+2026-02-09 21:00:00,020 - WARNING - Missing email for BBHCFN010 (Mr. Sathisha  Shetty)
+2026-02-09 21:00:00,020 - WARNING - Missing email for BBHCFN011 (Mrs. Prathika)
+2026-02-09 21:00:00,021 - WARNING - Missing email for BBHCFN012 (Mr. Akash)
+2026-02-09 21:00:00,021 - WARNING - Missing email for BBHCFN013 (Mrs. Mamatha  Shetty B)
+2026-02-09 21:00:00,021 - WARNING - Missing email for BBHCFN014 (Mr. Sachin Kumar)
+2026-02-09 21:00:00,021 - WARNING - Missing email for BBHCFN015 (Mr. Manjunath Kulala)
+2026-02-09 21:00:00,021 - WARNING - Missing email for BBHCFN016 (Mrs. Nishmitha K)
+2026-02-09 21:00:00,022 - WARNING - Missing email for BBHCFN017 (Mr. Darshan)
+2026-02-09 21:00:00,022 - WARNING - Missing email for BBHCFN018 (Mr. Sharath)
+2026-02-09 21:00:00,022 - WARNING - Missing email for BBHCFN019 (Mr. Rajesh  Shetty)
+2026-02-09 21:00:00,022 - WARNING - Missing email for BBHCFN020 (Mr. Ramesh Mogaveera)
+2026-02-09 21:00:00,022 - WARNING - Missing email for BBHCFN021 (Mr. Nithesh)
+2026-02-09 21:00:00,023 - WARNING - Missing email for BBHCFN022 (Mr. Raymond)
+2026-02-09 21:00:00,023 - WARNING - Missing email for BBHCFN023 (Mr. Chandrashekar Shetty)
+2026-02-09 21:00:00,023 - WARNING - Missing email for BBHCFN024 (Mrs. Rathna)
+2026-02-09 21:00:00,023 - WARNING - Missing email for BBHCFN025 (Mrs. Bhagyalakshmi)
+2026-02-09 21:00:00,023 - WARNING - Missing email for BBHCFN026 (Mrs. Tara)
+2026-02-09 21:00:00,023 - WARNING - Missing email for BBHCFN027 (Mrs. Yashoda)
+2026-02-09 21:00:00,024 - WARNING - Missing email for BBHCFN028 (Mrs. Preethi)
+2026-02-09 21:00:00,024 - WARNING - Missing email for BBHCFN029 (Mrs. Parvathi)
+2026-02-09 21:00:00,024 - WARNING - Missing email for BBHCFN030 (Mrs. Kamala)
+2026-02-09 21:00:04,822 - INFO - Daily processing complete. Emails sent: 1. Absentees: 84
+2026-02-09 21:00:04,822 - INFO - Job "process_daily_reports (trigger: cron[hour='21', minute='0'], next run at: 2026-02-10 21:00:00 +05)" executed successfully
+2026-02-09 21:02:30,062 - INFO - Removed job daily_report
+2026-02-09 21:02:30,063 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:03:00,014 - INFO - Running job "process_daily_reports (trigger: cron[hour='21', minute='3'], next run at: 2026-02-10 21:03:00 +05)" (scheduled at 2026-02-09 21:03:00+05:00)
+2026-02-09 21:03:04,458 - WARNING - Missing email for BBHCF002 (Dr. Chethan Shetty K)
+2026-02-09 21:03:04,459 - WARNING - Missing email for BBHCF003 (Mr. Rakshith Rao)
+2026-02-09 21:03:04,459 - WARNING - Missing email for BBHCF004 (Mr. Giriraj Bhat)
+2026-02-09 21:03:04,459 - WARNING - Missing email for BBHCF005 (Mrs. Veena V. Bhat)
+2026-02-09 21:03:04,459 - WARNING - Missing email for BBHCF006 (Mr. Rajesh Shetty)
+2026-02-09 21:03:04,459 - WARNING - Missing email for BBHCF007 (Mr. Satish Shetty)
+2026-02-09 21:03:04,459 - WARNING - Missing email for BBHCF008 (Mrs. Preeti Hegde)
+2026-02-09 21:03:04,459 - WARNING - Missing email for BBHCF009 (Mr. Sudhir Kumar)
+2026-02-09 21:03:04,460 - WARNING - Missing email for BBHCF010 (Mrs. Malathi)
+2026-02-09 21:03:04,460 - WARNING - Missing email for BBHCF011 (Mr. Yogeesh)
+2026-02-09 21:03:04,460 - WARNING - Missing email for BBHCF012 (Mr. Sathish Kanchan)
+2026-02-09 21:03:04,460 - WARNING - Missing email for BBHCF013 (Mrs. Prithvishri G. Shetty)
+2026-02-09 21:03:04,460 - WARNING - Missing email for BBHCF014 (Ms. Deepa Poojary)
+2026-02-09 21:03:04,460 - WARNING - Missing email for BBHCF015 (Mrs. Vinaya V. Shetty)
+2026-02-09 21:03:04,460 - WARNING - Missing email for BBHCF016 (Mr. Sharath Kumar)
+2026-02-09 21:03:04,460 - WARNING - Missing email for BBHCF017 (Mrs. Shwetha B.)
+2026-02-09 21:03:04,461 - WARNING - Missing email for BBHCF018 (Mrs. Joseline Renita D. Almeida)
+2026-02-09 21:03:04,461 - WARNING - Missing email for BBHCF019 (Ms. Pooja)
+2026-02-09 21:03:04,461 - WARNING - Missing email for BBHCF020 (Mr. Akshay Kumar)
+2026-02-09 21:03:04,461 - WARNING - Missing email for BBHCF021 (Mr. Kishor Krishna Marakala)
+2026-02-09 21:03:04,461 - WARNING - Missing email for BBHCF022 (Mr. Vinod Kumar K)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF023 (Mr. Shreyas)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF024 (Mrs. Nanda Rai)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF025 (Mrs. Avitha M. Correa)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF026 (Mr. Hareesha B.)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF027 (Mr. Praveen Mogaveera)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF028 (Mr. Rajath Bangera)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF029 (Ms. Vishalakshi S)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF030 (Mrs. Deepika  G)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF031 (Ms. Ravina C.  Poojari)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF032 (Mrs. Swathi G.  Rao)
+2026-02-09 21:03:04,462 - WARNING - Missing email for BBHCF033 (Mrs. Surekha)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF034 (Mrs. Reshma Shetty)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF035 (Mrs. Praveena M Poojary)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF036 (Ms. Rashmitha Shetty)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF037 (Dr. Deepa)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF038 (Mrs. Revathi D.)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF039 (Mrs. Megha S  Bhat)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF040 (Mr. Mahesh Kumar)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF041 (Mr. Harish Kanchan)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF042 (Mrs. Wilma Sharal Cornelio)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF043 (Mrs. Jayalakshmi K)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF044 (Mrs. Pavithra)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF045 (Mr. Shreekanth)
+2026-02-09 21:03:04,463 - WARNING - Missing email for BBHCF046 (Ms. Megha)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCF047 (Ms. Rashmi Gavadi)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCF049 (Mrs.  Nirmala  B.)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCF050 (Mrs. Vijaya Shree A)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCF051 (Ms. Shivani Adiga)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCF052 (Mr. Mahesh Poojari)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCF053 (Mr. Ranjith T.N.)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCF054 (Mr. Thimmappa D.S)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCF055 (Mr. Mahesh Naik)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCFN001 (Ms. Gayathri Shet)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCFN002 (Mrs. Surekha Shetty)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCFN003 (Mr. Sudheendra K.S)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCFN004 (Mrs. Vidyavathi Shetty)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCFN005 (Ms. Sangeetha)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCFN006 (Mr. Sharath kotari)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCFN007 (Mr. Nithyananda Nayak)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCFN008 (Mr. Rakshith K.)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCFN009 (Mrs. Supreetha)
+2026-02-09 21:03:04,464 - WARNING - Missing email for BBHCFN010 (Mr. Sathisha  Shetty)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN011 (Mrs. Prathika)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN012 (Mr. Akash)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN013 (Mrs. Mamatha  Shetty B)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN014 (Mr. Sachin Kumar)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN015 (Mr. Manjunath Kulala)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN016 (Mrs. Nishmitha K)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN017 (Mr. Darshan)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN018 (Mr. Sharath)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN019 (Mr. Rajesh  Shetty)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN020 (Mr. Ramesh Mogaveera)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN021 (Mr. Nithesh)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN022 (Mr. Raymond)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN023 (Mr. Chandrashekar Shetty)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN024 (Mrs. Rathna)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN025 (Mrs. Bhagyalakshmi)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN026 (Mrs. Tara)
+2026-02-09 21:03:04,465 - WARNING - Missing email for BBHCFN027 (Mrs. Yashoda)
+2026-02-09 21:03:04,466 - WARNING - Missing email for BBHCFN028 (Mrs. Preethi)
+2026-02-09 21:03:04,466 - WARNING - Missing email for BBHCFN029 (Mrs. Parvathi)
+2026-02-09 21:03:04,466 - WARNING - Missing email for BBHCFN030 (Mrs. Kamala)
+2026-02-09 21:03:12,095 - INFO - Daily processing complete. Emails sent: 2. Absentees: 84
+2026-02-09 21:03:12,096 - INFO - Job "process_daily_reports (trigger: cron[hour='21', minute='3'], next run at: 2026-02-10 21:03:00 +05)" executed successfully
+2026-02-09 21:04:56,496 - INFO - Removed job daily_report
+2026-02-09 21:04:56,498 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:05:00,009 - INFO - Running job "process_daily_reports (trigger: cron[hour='21', minute='5'], next run at: 2026-02-10 21:05:00 +05)" (scheduled at 2026-02-09 21:05:00+05:00)
+2026-02-09 21:05:00,009 - INFO - Attendance file empty for 09-02-2026. Skipping emails.
+2026-02-09 21:05:00,010 - INFO - Job "process_daily_reports (trigger: cron[hour='21', minute='5'], next run at: 2026-02-10 21:05:00 +05)" executed successfully
+2026-02-09 21:07:20,074 - INFO - Scheduler has been shut down
+2026-02-09 21:07:27,938 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 21:07:27,940 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:07:27,940 - INFO - Scheduler started
+2026-02-09 21:08:03,651 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 21:08:03,654 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:08:03,654 - INFO - Scheduler started
+2026-02-09 21:08:03,656 - INFO - Scheduler has been shut down
+2026-02-09 21:08:31,888 - INFO - Scheduler has been shut down
+2026-02-09 21:08:34,176 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 21:08:34,177 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:08:34,177 - INFO - Scheduler started
+2026-02-09 21:08:43,736 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 21:08:43,738 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:08:43,738 - INFO - Scheduler started
+2026-02-09 21:08:43,740 - INFO - Scheduler has been shut down
+2026-02-09 21:09:24,091 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 21:09:24,094 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:09:24,094 - INFO - Scheduler started
+2026-02-09 21:09:24,096 - INFO - Scheduler has been shut down
+2026-02-09 21:09:57,041 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 21:09:57,042 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:09:57,043 - INFO - Scheduler started
+2026-02-09 21:10:06,463 - INFO - Scheduler has been shut down
+2026-02-09 21:10:13,295 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 21:10:13,297 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:10:13,297 - INFO - Scheduler started
+2026-02-09 21:16:08,065 - INFO - Scheduler has been shut down
+2026-02-09 21:16:17,357 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 21:16:17,359 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:16:17,359 - INFO - Scheduler started
+2026-02-09 21:17:40,141 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-09 21:17:40,143 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-09 21:17:40,143 - INFO - Scheduler started
+2026-02-12 21:04:09,817 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-12 21:04:09,820 - INFO - Added job "process_daily_reports" to job store "default"
+2026-02-12 21:04:09,821 - INFO - Scheduler started
+2026-02-12 21:05:00,015 - INFO - Running job "process_daily_reports (trigger: cron[hour='21', minute='5'], next run at: 2026-02-12 21:05:00 +05)" (scheduled at 2026-02-12 21:05:00+05:00)
+2026-02-12 21:05:00,017 - INFO - No attendance record for 12-02-2026. Skipping emails (Possible Holiday).
+2026-02-12 21:05:00,017 - INFO - Job "process_daily_reports (trigger: cron[hour='21', minute='5'], next run at: 2026-02-13 21:05:00 +05)" executed successfully

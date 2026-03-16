@@ -1,0 +1,8 @@
+{
+  "attendance_timeout": 10,
+  "inactivity_timeout": 5,
+  "match_threshold": 0.45,
+  "min_face_size": 15,
+  "internet_alert_interval": 5,
+  "email_report_time": "21:05"
+}

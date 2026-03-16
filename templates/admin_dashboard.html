@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Graahi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #1a73e8;
+            --sidebar-color: #ffffff;
+            --bg-color: #f8f9fa;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            display: flex;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 260px;
+            background: var(--sidebar-color);
+            border-right: 1px solid #dadce0;
+            display: flex;
+            flex-direction: column;
+            padding: 2rem 0;
+            position: fixed;
+            height: 100vh;
+            z-index: 100;
+        }
+
+        .sidebar-header {
+            padding: 0 2rem;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .sidebar-header h2 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            margin: 0;
+            font-weight: 700;
+        }
+
+        /* College Header in Admin */
+        .college-header-admin {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+            border-radius: 12px;
+            border: 1px solid #dadce0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .college-header-admin::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(to right,
+                    rgba(255, 255, 255, 0) 0%,
+                    rgba(255, 255, 255, 0.4) 50%,
+                    rgba(255, 255, 255, 0) 100%);
+            transform: rotate(30deg);
+            animation: shimmer 8s infinite linear;
+            pointer-events: none;
+        }
+
+        @keyframes shimmer {
+            0% {
+                transform: translateX(-150%) rotate(30deg);
+            }
+
+            100% {
+                transform: translateX(150%) rotate(30deg);
+            }
+        }
+
+        .college-header-admin img {
+            width: 80px;
+            height: auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .college-header-admin .info {
+            position: relative;
+            z-index: 1;
+        }
+
+        .college-header-admin .info h1 {
+            font-size: 1.5rem;
+            margin: 0;
+            color: #1a202c;
+            font-weight: 700;
+        }
+
+        .college-divider {
+            height: 1px;
+            width: 100%;
+            max-width: 580px;
+            background-color: #dadce0;
+            margin: 10px 0;
+        }
+
+        .college-header-admin .info p {
+            margin: 0;
+            color: #5f6368;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .nav-item a {
+            display: flex;
+            align-items: center;
+            padding: 12px 2rem;
+            color: #5f6368;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .nav-item a:hover,
+        .nav-item a.active {
+            background: #e8f0fe;
+            color: var(--primary-color);
+        }
+
+        .nav-item a i {
+            margin-right: 12px;
+            width: 20px;
+            text-align: center;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: 260px;
+            flex: 1;
+            padding: 2rem;
+            min-width: 0;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-decoration: none;
+            border: 1px solid transparent;
+            transition: all 0.2s;
+        }
+
+        .stat-card:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-card i {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .stat-card h3 {
+            margin: 0;
+            color: #202124;
+            font-size: 1.1rem;
+        }
+
+        .stat-card p {
+            margin: 0;
+            color: #5f6368;
+            font-size: 0.9rem;
+        }
+
+        .sign-out {
+            margin-top: auto;
+            padding: 2rem 2rem 3rem;
+        }
+
+        .sign-out a {
+            color: #d93025;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .sidebar {
+                width: 70px;
+            }
+
+            .sidebar-header h2,
+            .nav-item span,
+            .sign-out span {
+                display: none;
+            }
+
+            .main-content {
+                margin-left: 70px;
+                padding: 1.5rem;
+            }
+
+            .sidebar-header {
+                padding: 0;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .main-content {
+                padding: 1rem;
+            }
+
+            .college-header-admin img {
+                width: 50px;
+            }
+
+            .college-header-admin .info h1 {
+                font-size: 1.2rem;
+            }
+
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h2>Graahi</h2>
+        </div>
+        <ul class="nav-links">
+            <li class="nav-item">
+                <a href="/admin/dashboard" class="active">
+                    <i class="fas fa-th-large"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/admin/register-faculty">
+                    <i class="fas fa-user-plus"></i>
+                    <span>Register Faculty</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/admin/list-faculty">
+                    <i class="fas fa-users"></i>
+                    <span>List Faculty</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="/">
+                    <i class="fas fa-home"></i>
+                    <span>Go to Home</span>
+                </a>
+            </li>
+        </ul>
+        <div class="sign-out">
+            <a href="/admin">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Sign Out</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="college-header-admin">
+            <img src="/static/logo-removebg-preview.png" alt="Logo">
+            <div class="info">
+                <h1>Dr. B. B. Hegde First Grade College, Kundapura</h1>
+                <div class="college-divider"></div>
+                <p>A Unit of Coondapur Education Society (R)</p>
+            </div>
+        </div>
+
+        <h1>Welcome, Admin</h1>
+        <p>Manage faculty and system settings from here.</p>
+
+        <div class="dashboard-grid" style="display: block; width: 100%;">
+            <div class="stat-card"
+                style="cursor: default; width: 100%; border: 1.5px solid var(--primary-color); padding: 2rem;">
+                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 25px;">
+                    <div
+                        style="width: 55px; height: 55px; background: #e8f0fe; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--primary-color);">
+                        <i class="fas fa-sliders-h" style="font-size: 1.6rem;"></i>
+                    </div>
+                    <div>
+                        <h3 style="margin: 0; font-size: 1.4rem; color: #1a202c;">System Configuration</h3>
+                        <p style="margin: 0; color: #5f6368; font-size: 0.95rem;">Attendance behavior settings</p>
+                    </div>
+                </div>
+
+                <form action="/admin/update-config" method="POST"
+                    style="display: flex; flex-direction: column; gap: 30px;">
+
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 25px;">
+
+                        <!-- Recognition Timing -->
+                        <div
+                            style="background: #f8f9fa; padding: 22px; border-radius: 15px; border: 1px solid #e1e4e8; transition: transform 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                            <div
+                                style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                                <span style="font-weight: 700; font-size: 1.1rem; color: #3c4043;">Recognition
+                                    Popup</span>
+                                <span
+                                    style="font-size: 0.75rem; color: #1a73e8; background: #e8f0fe; padding: 4px 12px; border-radius: 20px; font-weight: 800; text-transform: uppercase;">Seconds</span>
+                            </div>
+                            <p style="font-size: 0.9rem; color: #5f6368; margin-bottom: 15px; line-height: 1.5;">Sets
+                                how long the success/failure confirmation modal remains visible on screen.</p>
+                            <input type="number" name="timeout"
+                                value="{{ config.timeout or config.attendance_timeout or 10 }}" min="1" max="60"
+                                required
+                                style="padding: 14px; border: 1.5px solid #dadce0; border-radius: 10px; width: 100%; font-size: 1.2rem; font-weight: 600; color: #1a73e8; background: white; outline: none;">
+                        </div>
+
+                        <!-- Power Save Inactivity -->
+                        <div
+                            style="background: #f8f9fa; padding: 22px; border-radius: 15px; border: 1px solid #e1e4e8; transition: transform 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                            <div
+                                style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                                <span style="font-weight: 700; font-size: 1.1rem; color: #3c4043;">Inactivity
+                                    Power-Save</span>
+                                <span
+                                    style="font-size: 0.75rem; color: #34a853; background: #e6f4ea; padding: 4px 12px; border-radius: 20px; font-weight: 800; text-transform: uppercase;">Minutes</span>
+                            </div>
+                            <p style="font-size: 0.9rem; color: #5f6368; margin-bottom: 15px; line-height: 1.5;">
+                                Duration of camera inactivity before auto-redirecting to the home navigation page.</p>
+                            <input type="number" name="inactivity_timeout" value="{{ config.inactivity_timeout or 5 }}"
+                                min="1" max="60" required
+                                style="padding: 14px; border: 1.5px solid #dadce0; border-radius: 10px; width: 100%; font-size: 1.2rem; font-weight: 600; color: #34a853; background: white; outline: none;">
+                        </div>
+
+                        <!-- Recognition Sensitivity -->
+                        <div
+                            style="background: #f8f9fa; padding: 22px; border-radius: 15px; border: 1px solid #e1e4e8; transition: transform 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                            <div
+                                style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                                <span style="font-weight: 700; font-size: 1.1rem; color: #3c4043;">Recognition
+                                    Sensitivity</span>
+                                <span
+                                    style="font-size: 0.75rem; color: #f9ab00; background: #fff4e5; padding: 4px 12px; border-radius: 20px; font-weight: 800; text-transform: uppercase;">Confidence</span>
+                            </div>
+                            <p style="font-size: 0.9rem; color: #5f6368; margin-bottom: 15px; line-height: 1.5;">
+                                Mathematical threshold for matching. 0.50+ is highly strict, 0.40- is more permissive.
+                            </p>
+                            <input type="number" name="match_threshold" value="{{ config.match_threshold or 0.45 }}"
+                                min="0.10" max="0.90" step="0.01" required
+                                style="padding: 14px; border: 1.5px solid #dadce0; border-radius: 10px; width: 100%; font-size: 1.2rem; font-weight: 600; color: #f9ab00; background: white; outline: none;">
+                        </div>
+
+                        <!-- Proximity Filter -->
+                        <div
+                            style="background: #f8f9fa; padding: 22px; border-radius: 15px; border: 1px solid #e1e4e8; transition: transform 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                            <div
+                                style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                                <span style="font-weight: 700; font-size: 1.1rem; color: #3c4043;">Distance Filter
+                                    (Close Face)</span>
+                                <span
+                                    style="font-size: 0.75rem; color: #a142f4; background: #f3e8fd; padding: 4px 12px; border-radius: 20px; font-weight: 800; text-transform: uppercase;">Area
+                                    %</span>
+                            </div>
+                            <p style="font-size: 0.9rem; color: #5f6368; margin-bottom: 15px; line-height: 1.5;">Minimum
+                                screen area the face must occupy. Prevents accidental background recognition.</p>
+                            <input type="number" name="min_face_size" value="{{ config.min_face_size or 15 }}" min="5"
+                                max="50" required
+                                style="padding: 14px; border: 1.5px solid #dadce0; border-radius: 10px; width: 100%; font-size: 1.2rem; font-weight: 600; color: #a142f4; background: white; outline: none;">
+                        </div>
+
+                        <!-- Internet Alert Interval -->
+                        <div
+                            style="background: #f8f9fa; padding: 22px; border-radius: 15px; border: 1px solid #e1e4e8; transition: transform 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                            <div
+                                style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                                <span style="font-weight: 700; font-size: 1.1rem; color: #3c4043;">Network Alert
+                                    Gap</span>
+                                <span
+                                    style="font-size: 0.75rem; color: #ea4335; background: #fce8e6; padding: 4px 12px; border-radius: 20px; font-weight: 800; text-transform: uppercase;">Seconds</span>
+                            </div>
+                            <p style="font-size: 0.9rem; color: #5f6368; margin-bottom: 15px; line-height: 1.5;">
+                                Interval between repeating "No Internet" audio alerts when the connection is lost.</p>
+                            <input type="number" name="internet_alert_interval"
+                                value="{{ config.internet_alert_interval or 5 }}" min="1" max="60" required
+                                style="padding: 14px; border: 1.5px solid #dadce0; border-radius: 10px; width: 100%; font-size: 1.2rem; font-weight: 600; color: #ea4335; background: white; outline: none;">
+                        </div>
+
+                        <!-- Email Report Schedule -->
+                        <div
+                            style="background: #f8f9fa; padding: 22px; border-radius: 15px; border: 1px solid #e1e4e8; transition: transform 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                            <div
+                                style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                                <span style="font-weight: 700; font-size: 1.1rem; color: #3c4043;">Daily Email Report
+                                    Time</span>
+                                <span
+                                    style="font-size: 0.75rem; color: #1a73e8; background: #e8f0fe; padding: 4px 12px; border-radius: 20px; font-weight: 800; text-transform: uppercase;">24H
+                                    Format</span>
+                            </div>
+                            <p style="font-size: 0.9rem; color: #5f6368; margin-bottom: 15px; line-height: 1.5;">
+                                Time when the automated attendance/absentee emails will be dispatched to all faculty.
+                            </p>
+                            <input type="time" name="email_report_time"
+                                value="{{ config.email_report_time or '22:00' }}" required
+                                style="padding: 14px; border: 1.5px solid #dadce0; border-radius: 10px; width: 100%; font-size: 1.2rem; font-weight: 600; color: #1a73e8; background: white; outline: none;">
+                        </div>
+                    </div>
+
+                    <div style="display: flex; justify-content: flex-end; padding-top: 10px;">
+                        <button type="submit"
+                            style="padding: 18px 60px; background: var(--primary-color); color: white; border: none; border-radius: 12px; cursor: pointer; font-weight: 700; font-size: 1.1rem; transition: all 0.3s; box-shadow: 0 6px 15px rgba(26, 115, 232, 0.3); display: flex; align-items: center; gap: 10px;">
+                            <i class="fas fa-save"></i>
+                            Save Global Configuration
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
